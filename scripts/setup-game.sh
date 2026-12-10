@@ -17,16 +17,6 @@ if [[ -d "$ROOT/public/game/wasm" && ! -f "$ROOT/public/game/1.8/wasm/assets.epw
   mv "$ROOT/public/game/js" "$ROOT/public/game/1.8/js"
 fi
 
-echo "==> Downloading Eaglercraft 1.5.2 JS (~12 MB)..."
-curl -fL --progress-bar -o "$ROOT/public/game/1.5/js/assets.epk" \
-  "$BASE18/Eaglercraft_1.5_Web/assets.epk"
-curl -fL --progress-bar -o "$ROOT/public/game/1.5/js/classes.js" \
-  "$BASE18/Eaglercraft_1.5_Web/classes.js"
-curl -fL -o "$ROOT/public/game/1.5/js/eagswebrtc.js" \
-  "$BASE18/Eaglercraft_1.5_Web/eagswebrtc.js"
-curl -fL -o "$ROOT/public/game/1.5/js/worker_bootstrap.js" \
-  "$BASE18/Eaglercraft_1.5_Web/worker_bootstrap.js"
-
 echo "==> Downloading EaglercraftX 1.8.8 WASM-GC (~12 MB)..."
 curl -fL --progress-bar -o "$ROOT/public/game/1.8/wasm/assets.epw" \
   "$BASE18/EaglercraftX_1.8_WASM-GC_Web/assets.epw"
